@@ -1,19 +1,20 @@
 # Strona Molinkelus
 
-Statyczna strona firmy (PL/EN) z polityką prywatności, do hostowania na GitHub Pages.
+Statyczna strona firmy (PL/EN) z polityką prywatności, hostowana na GitHub Pages:
+**https://molinkelus.github.io/**
 
-- `index.html` – strona główna (gry, kontakt)
-- `polityka-prywatnosci.html` – polityka prywatności gier i strony (link do Google Play Console)
+- `index.html` – strona główna (gry, testowanie oprogramowania, kontakt)
+- `polityka-prywatnosci.html` – polityka prywatności gier i strony (link w Google Play Console):
+  https://molinkelus.github.io/polityka-prywatnosci.html
+- `app-ads.txt` – autoryzacja sprzedawców reklam dla AdMob; musi leżeć w katalogu głównym domeny:
+  https://molinkelus.github.io/app-ads.txt
 - `?lang=pl` / `?lang=en` w adresie wymusza język
 
-## Przed publikacją
+## Nie usuwać
 
-Podmień znaczniki w obu plikach HTML: `[NAZWA FIRMY Z CEIDG]`, `[ADRES Z CEIDG]`, `[NIP]`, `[EMAIL]`, `[DATA PUBLIKACJI]`.
+- znacznika `google-site-verification` w `index.html` – Google okresowo sprawdza weryfikację strony (Search Console / Play Console),
+- pliku `app-ads.txt`.
 
-## Publikacja na GitHub Pages
+## Publikacja
 
-1. Utwórz publiczne repozytorium. Adres `https://molinkelus.github.io/` wymaga konta lub (darmowej) organizacji GitHub o nazwie `molinkelus` i repozytorium `molinkelus.github.io`. Repozytorium `strona` na zwykłym koncie da adres `https://<konto>.github.io/strona/`.
-2. Wrzuć zawartość tego folderu do gałęzi `main`.
-3. Repozytorium → Settings → Pages → Source: *Deploy from a branch*, Branch: `main`, folder `/ (root)`.
-
-Polityka prywatności będzie pod adresem `https://<konto>.github.io/polityka-prywatnosci.html`.
+Każdy `git push` do gałęzi `main` publikuje stronę (GitHub Pages: *Deploy from a branch*, `main`, `/ (root)`). Zmiana pojawia się po około minucie.
