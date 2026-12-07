@@ -3,7 +3,7 @@
 Statyczna strona firmy (PL/EN) z polityką prywatności, hostowana na GitHub Pages:
 **https://molinkelus.github.io/**
 
-- `index.html` – strona główna (gry, testowanie oprogramowania, kontakt)
+- `index.html` – strona główna (gry, narzędzia, testowanie oprogramowania, kontakt)
 - `polityka-prywatnosci.html` – polityka prywatności gier i strony (link w Google Play Console):
   https://molinkelus.github.io/polityka-prywatnosci.html
 - `app-ads.txt` – autoryzacja sprzedawców reklam dla AdMob; musi leżeć w katalogu głównym domeny:
