@@ -112,6 +112,22 @@ footer.bottom {
 }
 footer.bottom a { color: var(--muted); }
 
+.game-head { display: flex; gap: 18px; align-items: center; margin-bottom: 12px; }
+.game-icon { width: 96px; height: 96px; border-radius: 22px; flex: none; box-shadow: 0 4px 14px rgba(30,27,75,.18); }
+.card .game-head h2 { margin: 0; }
+.card .game-head p { margin: 2px 0 0; }
+.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 16px 0; }
+.shots img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); display: block; }
+.play-btn {
+  display: inline-block; background: var(--text); color: var(--bg); text-decoration: none; font-weight: 700;
+  border-radius: 999px; padding: 10px 22px; margin: 4px 0;
+}
+.play-btn:hover { color: var(--bg); opacity: .88; }
+@media (max-width: 640px) {
+  .shots { grid-template-columns: repeat(2, 1fr); }
+  .game-icon { width: 72px; height: 72px; border-radius: 16px; }
+}
+
 @media (max-width: 640px) {
   header.top { flex-wrap: wrap; }
   header.top .brand img { height: 44px; }
